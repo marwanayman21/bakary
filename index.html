@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    rel="stylesheet"
+  />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="./style2.css" />
+    <meta name="author" content="Karim Abdelhalim">
+    <meta name="keypoint" content="bakery,bread,Cookies,begals">
+    <title>Bakery</title>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <img
+        src= "https://mahmoudzin.github.io/bakerysite/images/bakery-light-1.png"
+        alt=""
+      />
+      <div class="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#ourOffer"> our offer</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html" style="font-weight: bold; color: #e4c590;">Login</a>
+      </div>
+    </nav>
+    <nav class="mobnavbar">
+      <img
+        src= "https://mahmoudzin.github.io/bakerysite/images/bakery-light-1.png"
+        alt=""
+      />
+      <button
+      class="menubtn"
+    >
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    </nav>
+    <div class="navLinks menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#ourOffer"> our offer</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="sidebtns">
+      <div class="settings">
+        <i class="fa fa-cogs fa-lg" aria-hidden="true"></i>
+        <span>See Demo Sites</span>
+      </div>
+    <div class="cart">
+    <i class="fa fa-shopping-cart fa-lg" aria-hidden="true"></i>
+    <span>Buy Engage Now!</span>
+    </div>
+
+    </div>
+    <section id="home">
+      <div
+      class="imgBg h-[100vh] w-full -z-50 fixed"
+      style="
+        background-image: url(https://mahmoudzin.github.io/bakerysite/images/drew-coffman-1872.jpg);
+        background-size: cover;
+        background-position: center center;
+      "
+    ></div>
+      <div class="header">
+        <p>Welcome to</p>
+        <h1>Family Bakery</h1>
+        <p class="p2">
+          We're the biggest, best equipped and most advanced Bakery in the greater
+          Los Angeles area.
+        </p>
+        <div class="btns">
+          <button class="btn1">Learn More</button>
+          <button class="btn2">Contact us</button>
+        </div>
+        <div class="search-box" style="margin-top: 30px;">
+          <input type="text" id="searchInput" placeholder="Search for bread..." style="padding: 10px; border-radius: 5px; border: none; width: 250px;">
+          <button id="searchBtn" style="padding: 10px 20px; border-radius: 5px; border: none; background: #e4c590; color: white; cursor: pointer;">Search</button>
+          <div id="searchResult" style="margin-top: 10px; color: white; font-style: italic;">
+            <!-- Reflected XSS sink: We will use innerHTML in script.js -->
+          </div>
+        </div>
+      </div>
+     
+
+      <a class="swap" href="#about">
+        <span> </span>
+      </a>
+    </section>
+    <section id="about">
+      <div class="imgContainer">
+        <img
+          src="https://mahmoudzin.github.io/bakerysite/images/alexandru-stavrica-170390-800x760.jpg"
+          alt=""
+        />
+      </div>
+      <div class="info">
+        <h2>Who We Are?</h2>
+        <p>
+          We have been operating for over 30 years and are Members of The
+          Federation of Master Builders. We work on projects big and small from
+          small residential extensions to full house. We are so happy with this
+          theme. Everyday it make our lives better.
+        </p>
+        <ul>
+          <li><i class="fas fa-check fa-2x"></i> We care about environment.</li>
+          <li>
+            <i class="fas fa-users fa-2x"></i>We are trusted by hundreds of
+            clients.
+          </li>
+          <li><i class="fas fa-heart fa-2x"></i> Social media loves us!</li>
+          <li>
+            <i class="fas fa-list fa-2x"></i> This list is super easy to create.
+          </li>
+        </ul>
+      </div>
+      <a href="#about">
+        <span></span>
+      </a>
+    </section>
+    <section id="ourOffer">
+      <div class="info">
+        <h2>Our Location</h2>
+        <p>
+          We have been operating for over 30 years and are Members of The
+          Federation of Master Builders. We work on projects big and small from
+          small residential extensions to full house. We are so happy with this
+          theme. Everyday it make our lives better.
+        </p>
+        <p>
+          Story on projects big and small from small residential extensions to
+          full house. We are so happy with this theme. Everyday it make our
+          lives better.
+        </p>
+      </div>
+      <div class="imgContainer">
+        <img
+          src="https://mahmoudzin.github.io/bakerysite/images/full-2-800x640.jpg"
+          alt=""
+        />
+      </div>
+    </section>
+    <section id="gallery">
+      <h2>Our Baking</h2>
+      <div class="cardsContainer">
+        <div class="card">
+          <img
+            src="https://mahmoudzin.github.io/bakerysite/images/photo1.jpg"
+            alt=""
+          />
+          <h3>Superior Breads</h3>
+          <p>
+            Proin interdum, ante ut sollicitudin commodo, tellus quam sagittis
+            libero, at semper mauris velit a velit. Phasellus commodo turpis et
+            lacinia posuere
+          </p>
+        </div>
+        <div class="card">
+          <img
+            src="https://mahmoudzin.github.io/bakerysite/images/photo2.jpg"
+            alt=""
+          />
+          <h3>Bagels</h3>
+          <p>
+            Proin interdum, ante ut sollicitudin commodo, tellus quam sagittis
+            libero, at semper mauris velit a velit. Phasellus commodo turpis et
+            lacinia posuere
+          </p>
+        </div>
+        <div class="card">
+          <img
+            src="https://mahmoudzin.github.io/bakerysite/images/photo3.jpg"
+            alt=""
+          />
+          <h3>Cookies</h3>
+          <p>
+            Proin interdum, ante ut sollicitudin commodo, tellus quam sagittis
+            libero, at semper mauris velit a velit. Phasellus commodo turpis et
+            lacinia posuere
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="info">
+        <h2>Contact Information</h2>
+        <p>
+          I am text block. Click edit button to change this text. Lorem ipsum
+          dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+          nec ullamcorper mattis, pulvinar dapibus leo.
+        </p>
+        <ul>
+          <li>Our contact details:</li>
+          <li> 
+            <i class="fa fa-map-marker fa-2x" aria-hidden="true"></i>Manchester St 123-78B,
+            Random 713, UK
+          </li>
+          <li><i class="fas fa-phone fa-2x"></i>+46 123 456 789</li>
+          <li><i class="fas fa-headphones fa-2x"></i> +37 431 456 789</li>
+          <li><i class="fas fa-paper-plane fa-2x"></i> hello@sitename.com</li>
+        </ul>
+      </div>
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387760.8972538484!2d-74.25819379552928!3d40.705825113365805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f0839%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2suk!4v1587382625221!5m2!1sen!2suk"
+          width="600"
+          height="300px"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+    </section>
+
+    <section id="reviews" style="background: #fff; padding: 100px 50px;">
+      <h2 style="text-align: center; margin-bottom: 50px;">Customer Reviews</h2>
+      <div id="reviewsList" style="max-width: 800px; margin: 0 auto;">
+        <!-- Stored XSS sink -->
+      </div>
+      <div style="max-width: 600px; margin: 50px auto; padding: 20px; border: 1px solid #ddd; border-radius: 10px;">
+        <h3>Leave a Review</h3>
+        <input type="text" id="revName" placeholder="Your Name" style="width: 100%; padding: 10px; margin-bottom: 10px;">
+        <textarea id="revComment" placeholder="Your Comment" style="width: 100%; padding: 10px; height: 100px; margin-bottom: 10px;"></textarea>
+        <button id="submitReview" style="padding: 10px 30px; background: #e4c590; color: white; border: none; cursor: pointer;">Post Review</button>
+      </div>
+
+    <footer>
+      <div class="details">
+        <div class="col about">
+          <h3>About Us</h3>
+          <p>
+            I am text block. Click edit button to change this text. Lorem ipsum
+            dolor sit amet, consectetur. I am text block. Click edit button to
+            change this text. Lorem ipsum dolor sit amet, consectetur.
+          </p>
+          <p>
+            We are the champions! We are the most amazing theme of all time,
+            yeah.
+          </p>
+        </div>
+        <div class="col">
+          <h3>Why We Are Special?</h3>
+          <ul class="arrowList">
+            <li><i class="fas fa-chevron-right"></i>Our magical recipe.</li>
+
+            <li>
+              <i class="fas fa-chevron-right"></i>We are trusted by hundreds of
+              clients.
+            </li>
+            <li><i class="fas fa-chevron-right"></i>Social media loves us!</li>
+            <li>
+              <i class="fas fa-chevron-right"></i>This list is super easy to
+              create.
+            </li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Opening Hours</h3>
+          <ul class="arrowList">
+            <li><i class="fas fa-chevron-right"></i>Monday 10AM - 9PM</li>
+            <li><i class="fas fa-chevron-right"></i>Tuesday 10AM - 9PM</li>
+            <li><i class="fas fa-chevron-right"></i>Wednesday 10AM - 9PM</li>
+            <li><i class="fas fa-chevron-right"></i>Thursday 10AM - 10PM</li>
+            <li><i class="fas fa-chevron-right"></i>Friday 10AM - 10PM</li>
+            <li><i class="fas fa-chevron-right"></i>Weekends 10AM - 11PM</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Contact Details</h3>
+          <ul class="contactlist">
+            <li>
+              <i class="fas fa-map-marker fa-2x"></i> Manchester St 123-78B,
+              Random 713, UK
+            </li>
+            <li><i class="fas fa-phone fa-2x"></i>+46 123 456 789</li>
+            <li><i class="fa fa-at fa-2x" aria-hidden="true" ></i> Friday 10AM - 10PM Weekends 10AM - 11PM Contact Details Manchester Road 123-78B, Silictown 7854MD, Great Country +46 123 456 789 hello@sitename.com</li>
+            <li><i class="fas fa-globe fa-2x"></i> http://www.sitename.com</li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="contactsContainer">
+        <img
+          src="https://mahmoudzin.github.io/bakerysite/images/bakery-light-1.png"
+          alt=""
+        />
+        <p>Copyright 2022. All rights reserved.</p>
+        <div class="contacts">
+          <i class="fab fa-facebook fa-2x"></i>
+          <i class="fab fa-google-plus fa-2x"></i>
+          <i class="fab fa-linkedin fa-2x"></i>
+          <i class="fab fa-twitter fa-2x"></i>
+        </div>
+      </div>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
